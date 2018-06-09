@@ -1,0 +1,3 @@
+# LSG Server protocol
+
+TODO
