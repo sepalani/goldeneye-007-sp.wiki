@@ -1,0 +1,3 @@
+# AUTH Server protocol
+
+TODO
